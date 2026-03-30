@@ -1,0 +1,106 @@
+{
+  "series": [
+    {
+      "series_name": "Industrial Lab",
+      "theme": "Cybernetic Punk",
+      "style": "Neon, hydraulic pistons, rusted tech",
+      "toys": [
+        {
+          "id": "lab-gigi",
+          "character": "Gigi",
+          "name": "Snap-String Gigi",
+          "rarity": "Common",
+          "description": "Gigi wears a distressed flannel shirt with cybernetic armor. Her guitar has a snapped high-E string glowing with orange electricity.",
+          "imagePath": "/assets/lab_gigi.png",
+          "accessories": ["Electric Guitar", "Hydraulic Platform Boots"]
+        },
+        {
+          "id": "lab-frankie",
+          "character": "Frankie",
+          "name": "Pizza-Stick Frankie",
+          "rarity": "Common",
+          "description": "Frankie sits on rusted server crates, holding drumsticks repurposed from glowing pepperoni pizza slices.",
+          "imagePath": "/assets/lab_frankie.png",
+          "accessories": ["Pizza Drumsticks", "Helper Bot"]
+        },
+        {
+          "id": "lab-poppy",
+          "character": "Poppy",
+          "name": "Neon Synth Poppy",
+          "rarity": "Common",
+          "description": "Poppy is surrounded by floating neon-green keys. Her hair is tied with industrial zip-ties and fiber-optic ribbons.",
+          "imagePath": "/assets/lab_poppy.png",
+          "accessories": ["Floating Neon Keys", "Fiber-optic Ribbons"]
+        }
+      ]
+    },
+    {
+      "series_name": "À La Mode",
+      "theme": "French Patisserie",
+      "style": "Pastels, aprons, macaron/croissant props",
+      "toys": [
+        {
+          "id": "bakery-gigi",
+          "character": "Gigi",
+          "name": "Macaron Sweetheart Gigi",
+          "rarity": "Common",
+          "description": "Gigi brings the sweetness with a pastel pink and mint frilled apron over a gingham dress.",
+          "imagePath": "/assets/bakery_gigi.png",
+          "accessories": ["Giant strawberry macaron", "Pastel whisk"]
+        },
+        {
+          "id": "bakery-frankie",
+          "character": "Frankie",
+          "name": "Croissant Punk Frankie",
+          "rarity": "Common",
+          "description": "Frankie mixes baking with an edgy attitude, wearing an asymmetrical apron with silver chains.",
+          "imagePath": "/assets/bakery_frankie.png",
+          "accessories": ["Baguette guitar", "Golden croissant"]
+        },
+        {
+          "id": "bakery-poppy",
+          "character": "Poppy",
+          "name": "Choux Pastry Princess Poppy",
+          "rarity": "Rare",
+          "description": "The secret prize with a pearlescent finish and a lace veil held by a sugar-flower crown.",
+          "imagePath": "/assets/bakery_poppy.png",
+          "accessories": ["Tiered cake stand", "Golden piping nozzle"]
+        }
+      ]
+    },
+    {
+      "series_name": "Winter Break",
+      "theme": "Luxury Après-ski",
+      "style": "Puffy holographic coats, knit beanies, hot cocoa",
+      "toys": [
+        {
+          "id": "winter-gigi",
+          "character": "Gigi",
+          "name": "Cocoa Cutie Gigi",
+          "rarity": "Common",
+          "description": "Ready to chill by the fire in a holographic baby-blue puffer jacket and chunky snow boots.",
+          "imagePath": "/assets/winter_gigi.png",
+          "accessories": ["Hot cocoa mug", "Knitted mittens"]
+        },
+        {
+          "id": "winter-frankie",
+          "character": "Frankie",
+          "name": "Black Diamond Frankie",
+          "rarity": "Common",
+          "description": "Frankie hits the slopes in an iridescent black ski suit with metallic zippers and spiked boots.",
+          "imagePath": "/assets/winter_frankie.png",
+          "accessories": ["Reflective goggles", "Sleek snowboard"]
+        },
+        {
+          "id": "winter-poppy",
+          "character": "Poppy",
+          "name": "Aurora Borealis Poppy",
+          "rarity": "Rare",
+          "description": "A stunning chase figure with a gradient color-shift coat that mimics the Northern Lights.",
+          "imagePath": "/assets/winter_poppy.png",
+          "accessories": ["Crystalline skis", "Snowflake wand"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Permanent+Marker&family=Patrick+Hand&family=Schoolbell&family=Space+Grotesk:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  canvas { border: none !important; outline: none !important; }
+  button, [role="button"], a { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4 14h7l-1 8 9-12h-7z' fill='%23e85d04' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, pointer; }
+
+  body {
+    margin: 0;
+    font-size: 22px;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4 14h7l-1 8 9-12h-7z' fill='%231c1008' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, auto;
+    color: #1c1008;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+
+    /*
+      Notebook paper effect:
+      1. Horizontal ruled lines every 32px (blue, like a real composition book)
+      2. Faint red margin line on the left (~72px in)
+      3. Subtle paper yellowing gradient underneath
+      4. Very light fibre texture on top
+    */
+    background-color: #f5f0e8;
+    background-image:
+      /* fibre texture */
+      repeating-linear-gradient(
+        96deg,
+        transparent,
+        transparent 40px,
+        rgba(139,90,43,0.025) 40px,
+        rgba(139,90,43,0.025) 41px
+      ),
+      /* red margin line */
+      linear-gradient(
+        90deg,
+        transparent 71px,
+        rgba(220,60,60,0.18) 71px,
+        rgba(220,60,60,0.18) 73px,
+        transparent 73px
+      ),
+      /* ruled lines */
+      repeating-linear-gradient(
+        180deg,
+        transparent,
+        transparent 31px,
+        rgba(100,130,200,0.18) 31px,
+        rgba(100,130,200,0.18) 32px
+      ),
+      /* paper colour — slightly warm, uneven */
+      linear-gradient(175deg, #faf7ef 0%, #f0ead8 40%, #f5f0e6 70%, #ede5d0 100%);
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    border: none;
+    text-align: left;
+  }
+}
+
+@layer utilities {
+  .font-hand      { font-family: 'Caveat', cursive; }
+  .font-marker    { font-family: 'Permanent Marker', cursive; }
+  .font-patrick   { font-family: 'Patrick Hand', cursive; }
+  .font-schoolbell{ font-family: 'Schoolbell', cursive; }
+
+  /* ── Rough stacked shadow ── */
+  .shadow-rough {
+    box-shadow:
+      2px  2px 0 rgba(0,0,0,0.28),
+      4px  4px 0 rgba(0,0,0,0.16),
+      7px  7px 0 rgba(0,0,0,0.08);
+  }
+  .shadow-rough-sm {
+    box-shadow:
+      1px  1px 0 rgba(0,0,0,0.30),
+      3px  3px 0 rgba(0,0,0,0.14),
+      5px  5px 0 rgba(0,0,0,0.07);
+  }
+  .shadow-rough-lg {
+    box-shadow:
+      3px  3px 0 rgba(0,0,0,0.30),
+      6px  6px 0 rgba(0,0,0,0.18),
+      11px 11px 0 rgba(0,0,0,0.09),
+      16px 16px 0 rgba(0,0,0,0.04);
+  }
+
+  /* ── Sticker feel ── */
+  .sticker {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+  }
+
+  /* ── Washi tape stripe texture ── */
+  .washi {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(255,255,255,0.22) 0px,
+      rgba(255,255,255,0.22) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+  }
+
+  /* ── Sketch / pencil filter shorthand ── */
+  .icon-sketch { filter: url(#hand-drawn); }
+
+  /* ── Polaroid card ── */
+  .polaroid {
+    background: #fff;
+    padding: 12px 12px 44px 12px;
+  }
+
+  /* ── Torn paper edge ── */
+  .torn-paper {
+    clip-path: polygon(
+      0% 5%, 15% 0%, 35% 8%, 55% 2%, 75% 10%, 90% 3%, 100% 8%,
+      100% 92%, 85% 100%, 65% 94%, 45% 98%, 25% 91%, 10% 99%, 0% 94%
+    );
+  }
+}
